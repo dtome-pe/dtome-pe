@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Diego</h1>
-<h3 align="center">A passionate software development student at 42 Barcelona</h3>
+<h3 align="center">Software developer</h3>
 
 I have completed the Common Core at 42 Barcelona, an innovative software engineering program based on self-directed learning, peer-to-peer collaboration, and project-based work. This experience not only strengthened my technical skills but also developed my time management, autonomy, initiative, and problem-solving abilities. https://42.fr/en/homepage/
 
